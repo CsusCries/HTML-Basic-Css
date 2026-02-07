@@ -1,0 +1,129 @@
+/* Global reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* Layout */
+main {
+    padding: 20px;
+}
+
+/* Header and nav bar */
+header {
+    width: 100%;
+    height: 90px;
+    background-color: grey;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+}
+
+.flex {
+    display: flex;
+    gap: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+.menu a:hover {
+    color: white;
+    background-color: black;
+}
+
+/* Home page */
+.home-main {
+    padding: 40px 20px;
+}
+
+.hero {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+}
+
+.site-name {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.welcome-text {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.featured {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Gallery page */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+.gallery figure {
+    text-align: center;
+    margin: 0;
+}
+
+.gallery img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 6px auto;
+}
+
+.gallery figcaption {
+    font-size: 0.9rem;
+}
+
+/* Services page */
+.services {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.service-card {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.service-card h2 {
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    margin: 0;
+}
+
+/* Contact page */
+main h1,
+main h2 {
+    margin-bottom: 10px;
+}
+
+form div {
+    margin-bottom: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    max-width: 400px;
+}
